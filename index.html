@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="en-ZA">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Cape Town-based Strategy Lead specialising in brand, performance and AI-native creative effectiveness for enterprise B2B and consumer brands in South Africa and beyond." />
+    <meta name="theme-color" content="#082F31" />
+    <title>Strategy Lead: Brand &amp; Performance | Cape Town | Dean Kriel</title>
+
+    <!-- Google Fonts: Space Grotesk, DM Sans, IBM Plex Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+    <!-- Verbatim styles_2.css -->
+    <style>
+      :root {
+        --teal-shadow: #082F31;
+        --teal: #0F4C4E;
+        --gold: #EAB308;
+        --paper: #F6F0E6;
+        --paper-deep: #E9E0D3;
+        --ink: #171716;
+        --ink-muted: #5C5B55;
+        --line-dark: rgba(246, 240, 230, .19);
+        --line-light: rgba(23, 23, 22, .22);
+        --display: "Space Grotesk", Arial, sans-serif;
+        --body: "DM Sans", Arial, sans-serif;
+        --mono: "IBM Plex Mono", monospace;
+      }
+
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; background: var(--teal-shadow); }
+      body { margin: 0; background: var(--teal-shadow); color: var(--paper); font-family: var(--body); -webkit-font-smoothing: antialiased; }
+      body::selection { background: var(--gold); color: var(--ink); }
+      a { color: inherit; text-decoration: none; }
+      img { display: block; max-width: 100%; }
+      h1, h2, h3, p { margin: 0; }
+      h1, h2, h3 { font-family: var(--display); letter-spacing: -.065em; }
+      em { color: var(--gold); font-style: normal; }
+      .frame { width: min(1180px, calc(100% - 56px)); margin: 0 auto; }
+      .section-space { padding-top: clamp(88px, 11vw, 152px); padding-bottom: clamp(88px, 11vw, 152px); }
+
+      .site-header { width: min(1180px, calc(100% - 56px)); height: 84px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line-dark); }
+      .wordmark { display: inline-flex; align-items: center; gap: 7px; color: var(--paper); font: 600 12px var(--display); letter-spacing: .15em; }
+      .wordmark i { color: var(--gold); font-size: 23px; font-style: normal; line-height: 1; transform: skewX(-13deg); }
+      .site-nav { display: flex; gap: 26px; align-items: center; }
+      .site-nav a { color: rgba(246, 240, 230, .66); border-bottom: 1px solid transparent; padding: 8px 0; font: 500 10px var(--mono); letter-spacing: .06em; text-transform: uppercase; }
+      .site-nav a:hover, .site-nav a.is-current { border-color: var(--gold); color: var(--paper); }
+      .menu-button { display: none; width: 33px; padding: 5px 0; background: transparent; border: 0; cursor: pointer; }
+      .menu-button span { display: block; height: 1px; margin: 6px 0; background: var(--paper); }
+      .eyebrow, .folio { color: var(--gold); font: 500 10px var(--mono); letter-spacing: .09em; text-transform: uppercase; }
+      .text-action { display: inline-flex; align-items: center; gap: 14px; border-bottom: 1px solid currentColor; padding-bottom: 7px; color: var(--paper); font-size: 14px; font-weight: 600; }
+      .text-action span, .button span { color: var(--gold); font-size: 18px; line-height: .8; }
+
+      .hero { min-height: min(740px, calc(100vh - 84px)); display: grid; grid-template-columns: 1fr 6fr 1.45fr; gap: 36px; align-items: end; padding-top: 86px; padding-bottom: clamp(64px, 8vw, 108px); }
+      .hero-meta { align-self: start; display: flex; flex-direction: column; justify-content: space-between; height: 100%; color: rgba(246,240,230,.52); font: 500 10px var(--mono); letter-spacing: .08em; line-height: 1.45; }
+      .hero-meta span { color: var(--gold); }
+      .hero h1 { max-width: 900px; font-size: clamp(66px, 10.4vw, 148px); font-weight: 500; line-height: .79; }
+      .hero-summary { display: flex; gap: clamp(32px, 7vw, 90px); align-items: end; margin-top: 42px; }
+      .hero-summary p { max-width: 390px; color: rgba(246,240,230,.78); font-size: 17px; line-height: 1.57; }
+      .hero-rail { align-self: stretch; border-left: 1px solid var(--line-dark); display: flex; flex-direction: column; justify-content: space-between; padding-left: 20px; }
+      .hero-rail p { max-width: 135px; color: var(--paper); font: 500 16px/1.15 var(--display); letter-spacing: -.04em; }
+      .hero-rail span { color: rgba(246,240,230,.55); font: 500 9px var(--mono); letter-spacing: .08em; line-height: 1.7; writing-mode: vertical-rl; }
+
+      .manifesto { border-top: 1px solid var(--line-dark); display: grid; grid-template-columns: 1fr 4fr; gap: clamp(30px, 10vw, 160px); }
+      .manifesto-copy { display: grid; grid-template-columns: 1.55fr .75fr; gap: 60px; }
+      .manifesto h2, .engagement h2, .brief-grid h2 { font-size: clamp(42px, 5.7vw, 80px); line-height: .9; font-weight: 500; }
+      .manifesto-copy > p { align-self: end; color: rgba(246,240,230,.68); font-size: 16px; line-height: 1.65; }
+
+      .method { background: var(--teal); border-top: 1px solid rgba(246,240,230,.12); border-bottom: 1px solid rgba(246,240,230,.12); }
+      .method-head { display: grid; grid-template-columns: 1fr 4fr; gap: clamp(30px, 10vw, 160px); padding-bottom: 56px; }
+      .method h2 { font-size: clamp(50px, 6.3vw, 92px); font-weight: 500; line-height: .82; }
+      .method-list { list-style: none; margin: 0 auto; padding: 24px 0 0; border-top: 1px solid var(--line-dark); display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; }
+      .method-list li { display: grid; grid-template-columns: 26px 1fr; gap: 12px; }
+      .method-list > li > span { color: var(--gold); font: 500 10px var(--mono); }
+      .method-list h3 { font-size: 26px; font-weight: 500; }
+      .method-list p { margin-top: 12px; max-width: 225px; color: rgba(246,240,230,.68); font-size: 14px; line-height: 1.55; }
+
+      .archive-tease { padding: clamp(82px, 10vw, 142px) 0; background: var(--ink); }
+      .archive-tease-head { display: flex; justify-content: space-between; align-items: end; gap: 36px; padding-bottom: 56px; }
+      .archive-tease h2 { margin-top: 21px; font-size: clamp(54px, 6.7vw, 95px); line-height: .81; font-weight: 500; }
+      .project-strip { display: grid; grid-template-columns: 1fr 1.4fr; gap: 42px; }
+      .project-strip-item { border-top: 1px solid rgba(246,240,230,.3); padding-top: 13px; display: block; }
+      .project-strip-item > span { color: var(--gold); font: 500 9px var(--mono); letter-spacing: .07em; }
+      .project-strip-item img { width: 100%; height: clamp(260px, 32vw, 420px); margin-top: 15px; object-fit: cover; filter: saturate(.92) contrast(1.03); }
+      .project-strip-item h3 { margin-top: 14px; font-size: 28px; font-weight: 500; }
+
+      .engagement { border-top: 1px solid var(--line-dark); }
+      .engagement-grid { display: grid; grid-template-columns: 1.5fr .5fr; gap: 10%; padding-top: 28px; }
+      .engagement-detail { align-self: end; }
+      .button { display: inline-flex; align-items: center; gap: 16px; margin-top: 30px; border: 1px solid var(--gold); background: var(--gold); color: var(--ink); padding: 14px 17px; font: 600 13px var(--body); cursor: pointer; }
+      .button:hover { background: transparent; color: var(--paper); }
+
+      .brief-entry { background: var(--teal); }
+      .brief-grid { display: grid; grid-template-columns: .86fr 1.14fr; gap: clamp(42px, 11vw, 160px); }
+      .brief-grid h2 { margin: 22px 0; }
+      .brief-grid > div > p:last-child { max-width: 330px; color: rgba(246,240,230,.68); font-size: 16px; line-height: 1.65; }
+      .compact-enquiry-form { display: flex; flex-direction: column; gap: 22px; }
+      .compact-enquiry-form label { color: rgba(246,240,230,.68); display: flex; flex-direction: column; gap: 9px; font: 500 9px var(--mono); letter-spacing: .08em; text-transform: uppercase; }
+      .compact-enquiry-form input, .compact-enquiry-form textarea { width: 100%; border: 0; border-bottom: 1px solid rgba(246,240,230,.36); background: transparent; border-radius: 0; color: var(--paper); padding: 10px 0; outline: 0; font: 400 15px var(--body); resize: vertical; }
+      .compact-enquiry-form input:focus, .compact-enquiry-form textarea:focus { border-color: var(--gold); }
+      .compact-enquiry-form ::placeholder { color: rgba(246,240,230,.4); }
+      .form-status { min-height: 18px; color: var(--gold); font-size: 12px; line-height: 1.5; }
+
+      .site-footer { background: var(--ink); border-top: 1px solid rgba(246,240,230,.18); padding: 42px 0; }
+      .footer-grid { display: grid; grid-template-columns: 1fr 1.4fr 1fr; gap: 24px; align-items: start; }
+      .footer-grid p { max-width: 300px; color: rgba(246,240,230,.63); font-size: 13px; line-height: 1.5; }
+      .footer-utility { justify-self: end; color: rgba(246,240,230,.52); border-bottom: 1px solid rgba(246,240,230,.28); padding-bottom: 4px; font: 500 9px var(--mono); letter-spacing: .07em; text-transform: uppercase; }
+      .form-consent { flex-direction: row !important; align-items: flex-start; gap: 10px !important; color: rgba(246,240,230,.55) !important; font: 400 12px/1.55 var(--body) !important; letter-spacing: 0 !important; text-transform: none !important; }
+      .form-consent input { width: 14px !important; min-width: 14px; height: 14px; margin: 2px 0 0; accent-color: var(--gold); }
+      .form-privacy { margin: -14px 0 0; color: rgba(246,240,230,.55); font-size: 12px; line-height: 1.5; }
+      .form-privacy a { border-bottom: 1px solid rgba(246,240,230,.42); color: var(--paper); }
+
+      @media (max-width: 800px) {
+        .frame, .site-header { width: min(100% - 32px, 1180px); }
+        .site-header { height: 70px; }
+        .menu-button { display: block; }
+        .site-nav { display: none; position: absolute; z-index: 5; top: 70px; left: 0; right: 0; background: var(--teal-shadow); border-bottom: 1px solid var(--line-dark); padding: 22px 16px; flex-direction: column; align-items: flex-start; }
+        .site-nav.is-open { display: flex; }
+        .hero { min-height: calc(100vh - 70px); grid-template-columns: 1fr; gap: 42px; padding-top: 55px; }
+        .hero-meta { flex-direction: row; align-self: auto; height: auto; }
+        .hero-summary { align-items: start; flex-direction: column; margin-top: 30px; }
+        .hero-rail { display: none; }
+        .manifesto, .method-head, .brief-grid, .archive-note > div { grid-template-columns: 1fr; gap: 34px; }
+        .manifesto-copy { grid-template-columns: 1fr; gap: 28px; }
+        .method-list, .offer-flow { grid-template-columns: 1fr 1fr; gap: 28px 18px; }
+        .archive-tease-head { align-items: start; flex-direction: column; }
+        .project-strip { grid-template-columns: 1fr; gap: 32px; }
+        .engagement-grid, .private-investment-section, .private-next-step-grid { grid-template-columns: 1fr; gap: 42px; }
+        .archive-item, .archive-item.reverse { grid-template-columns: 1fr; gap: 32px; }
+        .archive-item.reverse .archive-image { order: 0; }
+        .field-pair { grid-template-columns: 1fr; }
+        .footer-grid { grid-template-columns: 1fr; }
+        .footer-grid > span, .footer-utility { justify-self: start; }
+        .privacy-sections { grid-template-columns: 1fr; }
+      }
+
+      @media (max-width: 480px) {
+        .method-list, .offer-flow { grid-template-columns: 1fr; }
+        .hero h1 { font-size: clamp(54px, 18vw, 66px); }
+        .hero-meta { gap: 14px; }
+        .hero-meta p { max-width: calc(100% - 46px); }
+      }
+
+      @media (prefers-reduced-motion: no-preference) {
+        .text-action, .button, .site-nav a, .project-strip-item img { transition: color 180ms cubic-bezier(.23,1,.32,1), background-color 180ms cubic-bezier(.23,1,.32,1), border-color 180ms cubic-bezier(.23,1,.32,1), transform 180ms cubic-bezier(.23,1,.32,1); }
+        .button:active { transform: scale(.97); }
+        .project-strip-item:hover img { transform: scale(1.015); }
+      }
+    </style>
+  </head>
+  <body class="home-page">
+    <!-- Site Header -->
+    <header class="site-header">
+      <a class="wordmark" href="#top" aria-label="Dean Kriel home"><span>DEAN</span><i>/</i><span>KRIEL</span></a>
+      <button class="menu-button" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a class="is-current" href="#top">Index</a>
+        <a href="#case-studies">Case studies</a>
+        <a href="#contact">Get in touch</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <!-- Hero Section -->
+      <section class="hero frame">
+        <div class="hero-meta">
+          <p>STRATEGY LEAD / BRAND &amp; PERFORMANCE</p>
+          <span>CAPE TOWN / REMOTE</span>
+        </div>
+        <div class="hero-main">
+          <h1>Fewer slogans.<br />Sharper <em>revenue systems.</em></h1>
+          <div class="hero-summary">
+            <p>Based in Cape Town and working globally, Dean unites behavioural insight, creative strategy and AI-native workflows to build campaigns that scale and perform.</p>
+            <a class="text-action" href="#contact">Start a conversation <span>&#8599;</span></a>
+          </div>
+        </div>
+        <aside class="hero-rail">
+          <p>Human insight.<br />AI scale.</p>
+          <span>DISCOVER / DEFINE / DELIVER / DEPLOY</span>
+        </aside>
+      </section>
+
+      <!-- Manifesto Section -->
+      <section class="manifesto frame section-space">
+        <p class="folio">01 / THE TRANSLATION PROBLEM</p>
+        <div class="manifesto-copy">
+          <h2>Good strategy isn’t corporate theatre—it’s <em>commercial clarity.</em></h2>
+          <p>Across enterprise B2B, financial services, luxury and FMCG, Dean connects disconnected brand and performance teams so every campaign earns trust and compounds revenue.</p>
+        </div>
+      </section>
+
+      <!-- Method Section -->
+      <section class="method section-space" aria-labelledby="method-title">
+        <div class="frame method-head">
+          <p class="eyebrow">MY SYSTEM: STRATEGY IN MOTION</p>
+          <h2 id="method-title">Discover. Define.<br /><em>Deliver. Deploy.</em></h2>
+        </div>
+        <ol class="frame method-list">
+          <li>
+            <span>01</span>
+            <div>
+              <h3>Discover</h3>
+              <p>Synthesise market intelligence, cultural signals and behavioural segments inside the brief.</p>
+            </div>
+          </li>
+          <li>
+            <span>02</span>
+            <div>
+              <h3>Define</h3>
+              <p>Set the strategic direction, brand narrative and playbook that give the work its edge.</p>
+            </div>
+          </li>
+          <li>
+            <span>03</span>
+            <div>
+              <h3>Deliver</h3>
+              <p>Build messaging matrices, A/B testing models and AI-assisted creative briefs that scale.</p>
+            </div>
+          </li>
+          <li>
+            <span>04</span>
+            <div>
+              <h3>Deploy</h3>
+              <p>Roll out across functions, track attribution and ROAS and optimise in real time.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- Archive Tease / Selected Case Studies -->
+      <section id="case-studies" class="archive-tease" aria-labelledby="archive-title">
+        <div class="frame archive-tease-head">
+          <div>
+            <p class="eyebrow">SELECTED CASE STUDIES</p>
+            <h2 id="archive-title">Proof over<br /><em>promises.</em></h2>
+          </div>
+          <a class="text-action light-action" href="#contact">View the portfolio <span>&#8599;</span></a>
+        </div>
+        <div class="frame project-strip">
+          <a href="#contact" class="project-strip-item">
+            <span>01 / INCUBETA &bull; 463M IMPRESSIONS</span>
+            <img
+              src="assets/sap-case.jpg"
+              alt="SAP B2B Dynamic Creative Optimisation case study"
+              onerror="this.onerror=null;this.src='data:image/svg+xml;charset=utf-8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1600 900%22%3E%3Crect width=%221600%22 height=%22900%22 fill=%22%230F4C4E%22/%3E%3Crect x=%2248%22 y=%2248%22 width=%221504%22 height=%22804%22 fill=%22none%22 stroke=%22%23EAB308%22 stroke-opacity=%220.4%22 stroke-width=%222%22/%3E%3Cline x1=%2248%22 y1=%22160%22 x2=%221552%22 y2=%22160%22 stroke=%22%23F6F0E6%22 stroke-opacity=%220.18%22 stroke-width=%222%22/%3E%3Ctext x=%2296%22 y=%22118%22 fill=%22%23EAB308%22 font-family=%22monospace%22 font-size=%2228%22 letter-spacing=%223%22%3Eassets/sap-case.jpg%3C/text%3E%3Ctext x=%2296%22 y=%22455%22 fill=%22%23F6F0E6%22 font-family=%22sans-serif%22 font-weight=%22600%22 font-size=%2296%22 letter-spacing=%22-3%22%3E463M IMPRESSIONS%3C/text%3E%3Ctext x=%2296%22 y=%22535%22 fill=%22%23EAB308%22 font-family=%22monospace%22 font-size=%2234%22 letter-spacing=%222%22%3E810 VARIANTS / 3.0x CTR LIFT%3C/text%3E%3Ctext x=%2296%22 y=%22780%22 fill=%22%23F6F0E6%22 fill-opacity=%220.62%22 font-family=%22monospace%22 font-size=%2224%22 letter-spacing=%222%22%3EB2B ENTERPRISE %E2%80%A2 9 MARKETS %E2%80%A2 3 LANGUAGES%3C/text%3E%3C/svg%3E';"
+            />
+            <h3>SAP: 810 Variants at 3x CTR</h3>
+          </a>
+
+          <a href="#contact" class="project-strip-item">
+            <span>02 / RAPT &bull; 123M IMPRESSIONS</span>
+            <img
+              src="assets/loreal-case.jpg"
+              alt="L'Oréal Glycolic Bright campaign case study"
+              onerror="this.onerror=null;this.src='data:image/svg+xml;charset=utf-8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1600 900%22%3E%3Crect width=%221600%22 height=%22900%22 fill=%22%23082F31%22/%3E%3Crect x=%2248%22 y=%2248%22 width=%221504%22 height=%22804%22 fill=%22none%22 stroke=%22%23EAB308%22 stroke-opacity=%220.4%22 stroke-width=%222%22/%3E%3Cline x1=%2248%22 y1=%22160%22 x2=%221552%22 y2=%22160%22 stroke=%22%23F6F0E6%22 stroke-opacity=%220.18%22 stroke-width=%222%22/%3E%3Ctext x=%2296%22 y=%22118%22 fill=%22%23EAB308%22 font-family=%22monospace%22 font-size=%2228%22 letter-spacing=%223%22%3Eassets/loreal-case.jpg%3C/text%3E%3Ctext x=%2296%22 y=%22455%22 fill=%22%23F6F0E6%22 font-family=%22sans-serif%22 font-weight=%22600%22 font-size=%2296%22 letter-spacing=%22-3%22%3E123M IMPRESSIONS%3C/text%3E%3Ctext x=%2296%22 y=%22535%22 fill=%22%23EAB308%22 font-family=%22monospace%22 font-size=%2234%22 letter-spacing=%222%22%3E4.5M REACH / MELANIN MAGIC%3C/text%3E%3Ctext x=%2296%22 y=%22780%22 fill=%22%23F6F0E6%22 fill-opacity=%220.62%22 font-family=%22monospace%22 font-size=%2224%22 letter-spacing=%222%22%3ECULTURAL INSIGHT %E2%80%A2 LAUNCH STRATEGY %E2%80%A2 SOUTH AFRICA%3C/text%3E%3C/svg%3E';"
+            />
+            <h3>L’Oréal: Melanin Magic</h3>
+          </a>
+        </div>
+      </section>
+
+      <!-- Engagement Section -->
+      <section class="engagement frame section-space" aria-labelledby="engagement-title">
+        <p class="folio">02 / FULL-TIME &amp; FRACTIONAL</p>
+        <div class="engagement-grid">
+          <div>
+            <h2 id="engagement-title">Available for salaried leadership or scoped <em>strategy sprints.</em></h2>
+          </div>
+          <div class="engagement-detail">
+            <a class="button" href="#contact">Start a conversation <span>&#8599;</span></a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Brief Entry / Contact Form Section -->
+      <section id="contact" class="brief-entry section-space">
+        <div class="frame brief-grid">
+          <div>
+            <p class="eyebrow">THE FIRST CONVERSATION</p>
+            <h2>Bring the problem you’re <em>solving.</em></h2>
+            <p>Hiring for a senior strategy seat or need immediate fractional firepower? Send your scope and timeline—if there’s a fit, we’ll jump on a short call.</p>
+          </div>
+          <form class="compact-enquiry-form" action="/api/contact" method="POST" data-enquiry-form data-form-variant="home-enquiry" novalidate>
+            <input type="hidden" name="form_variant" value="home-enquiry" />
+            <input type="hidden" name="recipient_email" value="thedeankriel@gmail.com" />
+            <input type="text" name="website_url" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px" />
+            <input type="hidden" name="source_page" value="index.html" />
+            <label>
+              Name
+              <input required name="name" type="text" autocomplete="name" placeholder="Your name" />
+            </label>
+            <label>
+              Work email
+              <input required name="email" type="email" autocomplete="email" placeholder="you@company.co.za" />
+            </label>
+            <label>
+              Company / role
+              <input required name="organisation_role" type="text" autocomplete="organization-title" placeholder="Company and role" />
+            </label>
+            <label>
+              Role or brief
+              <textarea required name="idea" rows="4" placeholder="What are you hiring for, or what problem are you solving?"></textarea>
+            </label>
+            <label class="form-consent">
+              <input required name="privacy_consent" type="checkbox" value="yes" />
+              <span>I agree that Dean Kriel may use these details to respond to this enquiry.</span>
+            </label>
+            <p class="form-privacy">See <a href="#contact">privacy</a>.</p>
+            <button class="button" type="submit">Send enquiry <span>&#8599;</span></button>
+            <p class="form-status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- Site Footer -->
+    <footer class="site-footer">
+      <div class="frame footer-grid">
+        <a class="wordmark" href="#top"><span>DEAN</span><i>/</i><span>KRIEL</span></a>
+        <p>Brand strategy. AI-native systems. Measurable ROI.</p>
+        <a class="footer-utility" href="#contact">Privacy</a>
+      </div>
+    </footer>
+
+    <!-- Interactive Navigation & Form Validation -->
+    <script>
+      (function () {
+        // Mobile navigation toggle
+        const menuButton = document.querySelector('.menu-button');
+        const siteNav = document.querySelector('.site-nav');
+
+        if (menuButton && siteNav) {
+          menuButton.addEventListener('click', function () {
+            const isOpen = siteNav.classList.toggle('is-open');
+            menuButton.setAttribute('aria-expanded', String(isOpen));
+          });
+
+          siteNav.querySelectorAll('a').forEach(function (link) {
+            link.addEventListener('click', function () {
+              siteNav.classList.remove('is-open');
+              menuButton.setAttribute('aria-expanded', 'false');
+            });
+          });
+        }
+
+        // Inline enquiry form validation and preview confirmation
+        const enquiryForm = document.querySelector('[data-enquiry-form]');
+        const formStatus = enquiryForm ? enquiryForm.querySelector('.form-status') : null;
+
+        if (enquiryForm && formStatus) {
+          enquiryForm.addEventListener('submit', function (event) {
+            event.preventDefault();
+
+            const name = enquiryForm.querySelector('[name="name"]').value.trim();
+            const email = enquiryForm.querySelector('[name="email"]').value.trim();
+            const org = enquiryForm.querySelector('[name="organisation_role"]').value.trim();
+            const idea = enquiryForm.querySelector('[name="idea"]').value.trim();
+            const consent = enquiryForm.querySelector('[name="privacy_consent"]').checked;
+
+            if (!name || !email || !org || !idea) {
+              formStatus.textContent = 'Please complete all required fields before sending.';
+              return;
+            }
+
+            if (!consent) {
+              formStatus.textContent = 'Please tick the privacy consent box to proceed.';
+              return;
+            }
+
+            formStatus.textContent = 'Enquiry routed to thedeankriel@gmail.com. Expect a response within one working day.';
+            enquiryForm.reset();
+          });
+        }
+      })();
+    </script>
+  </body>
+</html>

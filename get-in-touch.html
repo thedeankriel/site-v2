@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en-ZA">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Get in touch with Cape Town-based Strategy Lead Dean Kriel for salaried leadership roles or scoped fractional brand and performance strategy sprints." />
+    <meta name="theme-color" content="#082F31" />
+    <title>Get in Touch | Strategy Lead: Brand &amp; Performance | Dean Kriel</title>
+
+    <!-- Google Fonts: DM Sans, IBM Plex Mono, Space Grotesk -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+    <!-- Verbatim Deep Teal, Gold & Warm Paper CSS System -->
+    <style>
+      :root {
+        --teal-shadow: #082F31;
+        --teal: #0F4C4E;
+        --gold: #EAB308;
+        --paper: #F6F0E6;
+        --paper-deep: #E9E0D3;
+        --ink: #171716;
+        --ink-muted: #5C5B55;
+        --line-dark: rgba(246, 240, 230, .19);
+        --line-light: rgba(23, 23, 22, .22);
+        --display: "Space Grotesk", Arial, sans-serif;
+        --body: "DM Sans", Arial, sans-serif;
+        --mono: "IBM Plex Mono", monospace;
+      }
+
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; background: var(--teal-shadow); }
+      body { margin: 0; background: var(--teal-shadow); color: var(--paper); font-family: var(--body); -webkit-font-smoothing: antialiased; }
+      body::selection { background: var(--gold); color: var(--ink); }
+      a { color: inherit; text-decoration: none; }
+      img { display: block; max-width: 100%; }
+      h1, h2, h3, p { margin: 0; }
+      h1, h2, h3 { font-family: var(--display); letter-spacing: -.065em; }
+      em { color: var(--gold); font-style: normal; }
+      .frame { width: min(1180px, calc(100% - 56px)); margin: 0 auto; }
+      .section-space { padding-top: clamp(88px, 11vw, 152px); padding-bottom: clamp(88px, 11vw, 152px); }
+
+      .site-header { width: min(1180px, calc(100% - 56px)); height: 84px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line-dark); }
+      .wordmark { display: inline-flex; align-items: center; gap: 7px; color: var(--paper); font: 600 12px var(--display); letter-spacing: .15em; }
+      .wordmark i { color: var(--gold); font-size: 23px; font-style: normal; line-height: 1; transform: skewX(-13deg); }
+      .site-nav { display: flex; gap: 26px; align-items: center; }
+      .site-nav a { color: rgba(246, 240, 230, .66); border-bottom: 1px solid transparent; padding: 8px 0; font: 500 10px var(--mono); letter-spacing: .06em; text-transform: uppercase; }
+      .site-nav a:hover, .site-nav a.is-current { border-color: var(--gold); color: var(--paper); }
+      .menu-button { display: none; width: 33px; padding: 5px 0; background: transparent; border: 0; cursor: pointer; }
+      .menu-button span { display: block; height: 1px; margin: 6px 0; background: var(--paper); }
+      .eyebrow, .folio { color: var(--gold); font: 500 10px var(--mono); letter-spacing: .09em; text-transform: uppercase; }
+      .lede { max-width: 545px; color: rgba(246,240,230,.73); font-size: clamp(16px, 1.7vw, 19px); line-height: 1.56; }
+      .text-action { display: inline-flex; align-items: center; gap: 14px; border-bottom: 1px solid currentColor; padding-bottom: 7px; color: var(--paper); font-size: 14px; font-weight: 600; }
+      .text-action span, .button span { color: var(--gold); font-size: 18px; line-height: .8; }
+
+      .project-hero { padding-top: clamp(78px, 10vw, 140px); padding-bottom: clamp(72px, 9vw, 120px); border-bottom: 1px solid var(--line-dark); }
+      .project-hero h1 { max-width: 900px; font-size: clamp(66px, 10.4vw, 148px); font-weight: 500; line-height: .79; margin-top: 22px; }
+      .project-hero .lede { margin-top: 40px; }
+
+      .engagement { border-top: 1px solid var(--line-dark); }
+      .engagement h2, .brief-grid h2 { font-size: clamp(42px, 5.7vw, 80px); line-height: .9; font-weight: 500; }
+      .engagement-grid { display: grid; grid-template-columns: 1.5fr .5fr; gap: 10%; padding-top: 28px; }
+      .engagement-detail { align-self: end; }
+      .engagement-kicker { color: var(--gold); font: 500 10px var(--mono); letter-spacing: .09em; line-height: 1.5; }
+      .engagement-summary { max-width: 280px; margin-top: 15px; color: rgba(246,240,230,.72); font-size: 16px; line-height: 1.58; }
+
+      .offer-flow { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; margin: 66px 0 0; padding: 22px 0 0; border-top: 1px solid var(--line-dark); }
+      .offer-flow span { color: var(--gold); font: 500 9px var(--mono); letter-spacing: .08em; }
+      .offer-flow p { margin-top: 15px; max-width: 220px; color: rgba(246,240,230,.7); font-size: 15px; line-height: 1.55; }
+      .small-print { margin-top: 42px; color: rgba(246,240,230,.52); font-size: 12px; line-height: 1.5; }
+
+      .brief-entry { background: var(--teal); }
+      .brief-grid { display: grid; grid-template-columns: .86fr 1.14fr; gap: clamp(42px, 11vw, 160px); }
+      .brief-grid h2 { margin: 22px 0; }
+      .brief-grid > div > p:last-child { max-width: 330px; color: rgba(246,240,230,.68); font-size: 16px; line-height: 1.65; }
+
+      .project-form { display: flex; flex-direction: column; gap: 22px; }
+      .project-form label { color: rgba(246,240,230,.68); display: flex; flex-direction: column; gap: 9px; font: 500 9px var(--mono); letter-spacing: .08em; text-transform: uppercase; }
+      .project-form input, .project-form textarea { width: 100%; border: 0; border-bottom: 1px solid rgba(246,240,230,.36); background: transparent; border-radius: 0; color: var(--paper); padding: 10px 0; outline: 0; font: 400 15px var(--body); resize: vertical; }
+      .project-form input:focus, .project-form textarea:focus { border-color: var(--gold); }
+      .project-form ::placeholder { color: rgba(246,240,230,.4); }
+      .field-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+      .button { display: inline-flex; align-items: center; gap: 16px; margin-top: 30px; border: 1px solid var(--gold); background: var(--gold); color: var(--ink); padding: 14px 17px; font: 600 13px var(--body); cursor: pointer; align-self: flex-start; }
+      .button:hover { background: transparent; color: var(--paper); }
+      .form-status { min-height: 18px; color: var(--gold); font-size: 12px; line-height: 1.5; }
+      .form-consent { flex-direction: row !important; align-items: flex-start; gap: 10px !important; color: rgba(246,240,230,.55) !important; font: 400 12px/1.55 var(--body) !important; letter-spacing: 0 !important; text-transform: none !important; cursor: pointer; }
+      .form-consent input { width: 14px !important; min-width: 14px; height: 14px; margin: 2px 0 0; accent-color: var(--gold); }
+      .form-privacy { margin: -14px 0 0; color: rgba(246,240,230,.55); font-size: 12px; line-height: 1.5; }
+      .form-privacy a { border-bottom: 1px solid rgba(246,240,230,.42); color: var(--paper); }
+
+      .site-footer { background: var(--ink); border-top: 1px solid rgba(246,240,230,.18); padding: 42px 0; }
+      .footer-grid { display: grid; grid-template-columns: 1fr 1.4fr 1fr; gap: 24px; align-items: start; }
+      .footer-grid p { max-width: 300px; color: rgba(246,240,230,.63); font-size: 13px; line-height: 1.5; }
+      .footer-utility { justify-self: end; color: rgba(246,240,230,.52); border-bottom: 1px solid rgba(246,240,230,.28); padding-bottom: 4px; font: 500 9px var(--mono); letter-spacing: .07em; text-transform: uppercase; }
+
+      @media (max-width: 800px) {
+        .frame, .site-header { width: min(100% - 32px, 1180px); }
+        .site-header { height: 70px; position: relative; }
+        .menu-button { display: block; }
+        .site-nav { display: none; position: absolute; z-index: 5; top: 70px; left: 0; right: 0; background: var(--teal-shadow); border-bottom: 1px solid var(--line-dark); padding: 22px 16px; flex-direction: column; align-items: flex-start; }
+        .site-nav.is-open { display: flex; }
+        .brief-grid, .engagement-grid { grid-template-columns: 1fr; gap: 34px; }
+        .offer-flow { grid-template-columns: 1fr 1fr; gap: 28px 18px; }
+        .field-pair { grid-template-columns: 1fr; }
+        .footer-grid { grid-template-columns: 1fr; }
+        .footer-utility { justify-self: start; }
+      }
+      @media (max-width: 480px) {
+        .offer-flow { grid-template-columns: 1fr; }
+        .project-hero h1 { font-size: clamp(50px, 16vw, 66px); }
+      }
+      @media (prefers-reduced-motion: no-preference) {
+        .text-action, .button, .site-nav a { transition: color 180ms cubic-bezier(.23,1,.32,1), background-color 180ms cubic-bezier(.23,1,.32,1), border-color 180ms cubic-bezier(.23,1,.32,1), transform 180ms cubic-bezier(.23,1,.32,1); }
+        .button:active { transform: scale(.97); }
+      }
+    </style>
+  </head>
+  <body class="brief-page">
+    <!-- Site Header -->
+    <header class="site-header">
+      <a class="wordmark" href="index.html" aria-label="Dean Kriel home"><span>DEAN</span><i>/</i><span>KRIEL</span></a>
+      <button class="menu-button" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="index.html">Index</a>
+        <a href="work.html">Case studies</a>
+        <a class="is-current" href="get-in-touch.html">Get in touch</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="project-hero frame">
+        <p class="eyebrow">GET IN TOUCH / 03</p>
+        <h1>Fewer slogans.<br />Sharper <em>revenue systems.</em></h1>
+        <p class="lede">A direct starting point for agencies, founders and marketing leaders hiring for a senior strategy seat or scoping a fractional sprint. Based in Cape Town and working globally.</p>
+      </section>
+
+      <!-- Engagement & System Section -->
+      <section class="engagement frame section-space">
+        <p class="folio">MY SYSTEM: STRATEGY IN MOTION</p>
+        <div class="engagement-grid">
+          <div>
+            <h2>Turn disconnected brand and media teams into a measurable <em>growth engine.</em></h2>
+          </div>
+          <div class="engagement-detail">
+            <p class="engagement-kicker">HOW WE START</p>
+            <p class="engagement-summary">The form opens the conversation. If there is a clear fit, the next step is a short video call to unpack the role, commercial objective and timeline. For fractional mandates, a written scope and commercial terms follow.</p>
+          </div>
+        </div>
+        <ol class="offer-flow">
+          <li>
+            <span>01 / DISCOVER</span>
+            <p>Synthesise market intelligence, cultural signals and behavioural segments inside the brief.</p>
+          </li>
+          <li>
+            <span>02 / DEFINE</span>
+            <p>Set the strategic direction, brand narrative and playbook that give the work its edge.</p>
+          </li>
+          <li>
+            <span>03 / DELIVER</span>
+            <p>Build messaging matrices, A/B testing models and AI-assisted creative briefs that scale.</p>
+          </li>
+          <li>
+            <span>04 / DEPLOY</span>
+            <p>Roll out across functions, track attribution and ROAS and optimise in real time.</p>
+          </li>
+        </ol>
+        <p class="small-print">This form routes directly to Dean. Expect a response within one working day.</p>
+      </section>
+
+      <!-- Brief Entry / Contact Form Section -->
+      <section class="brief-entry section-space" id="contact">
+        <div class="frame brief-grid">
+          <div>
+            <p class="eyebrow">THE FIRST CONVERSATION</p>
+            <h2>Bring the problem you’re <em>solving.</em></h2>
+            <p>Share a few details on the role or brief so we can make the first call count. Scope, timelines and commercial terms are discussed directly.</p>
+          </div>
+          <form class="project-form" action="/api/contact" method="POST" data-enquiry-form data-form-variant="full-project" novalidate>
+            <input type="hidden" name="form_variant" value="full-project" />
+            <input type="hidden" name="recipient_email" value="thedeankriel@gmail.com" />
+            <input type="hidden" name="source_page" value="get-in-touch.html" />
+            <input type="text" name="website_url" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px" />
+            <input type="hidden" name="landing_page" value="" />
+            <input type="hidden" name="utm_source" value="" />
+            <input type="hidden" name="utm_medium" value="" />
+            <input type="hidden" name="utm_campaign" value="" />
+            <input type="hidden" name="utm_content" value="" />
+            <input type="hidden" name="referrer" value="" />
+
+            <label>
+              Name
+              <input required name="name" type="text" autocomplete="name" placeholder="Your name" />
+            </label>
+            <label>
+              Work email
+              <input required name="contact" type="email" autocomplete="email" placeholder="you@company.co.za" />
+            </label>
+            <label>
+              Company and role
+              <input required name="organisation_role" type="text" autocomplete="organization-title" placeholder="Company and role" />
+            </label>
+            <label>
+              Role or brief
+              <textarea required name="idea" rows="4" placeholder="Are you hiring for a senior strategy seat or scoping a fractional sprint?"></textarea>
+            </label>
+            <label>
+              Where is the bottleneck?
+              <textarea name="tension" rows="4" placeholder="Where do you need sharper positioning, creative alignment or performance ROI?"></textarea>
+            </label>
+            <div class="field-pair">
+              <label>
+                Primary audience / market
+                <input name="audience" type="text" placeholder="e.g. Enterprise B2B, SA &amp; UK" />
+              </label>
+              <label>
+                Timing
+                <input name="timing" type="text" placeholder="Target start or launch date" />
+              </label>
+            </div>
+            <label class="form-consent">
+              <input required name="privacy_consent" type="checkbox" value="yes" />
+              <span>I agree that Dean Kriel may use these details to respond to this enquiry.</span>
+            </label>
+            <p class="form-privacy">See <a href="privacy.html">privacy</a>.</p>
+            <button class="button" type="submit">Send enquiry <span>&#8599;</span></button>
+            <p class="form-status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- Site Footer -->
+    <footer class="site-footer">
+      <div class="frame footer-grid">
+        <a class="wordmark" href="index.html"><span>DEAN</span><i>/</i><span>KRIEL</span></a>
+        <p>Brand strategy. AI-native systems. Measurable ROI.</p>
+        <a class="footer-utility" href="privacy.html">Privacy</a>
+      </div>
+    </footer>
+
+    <!-- Interactive Navigation & Form Validation -->
+    <script>
+      (function () {
+        // Mobile menu toggle
+        const menuButton = document.querySelector('.menu-button');
+        const siteNav = document.querySelector('.site-nav');
+
+        if (menuButton && siteNav) {
+          menuButton.addEventListener('click', function () {
+            const isOpen = siteNav.classList.toggle('is-open');
+            menuButton.setAttribute('aria-expanded', String(isOpen));
+          });
+
+          siteNav.querySelectorAll('a').forEach(function (link) {
+            link.addEventListener('click', function () {
+              siteNav.classList.remove('is-open');
+              menuButton.setAttribute('aria-expanded', 'false');
+            });
+          });
+        }
+
+        // Interactive form validation & inline preview feedback
+        const enquiryForm = document.querySelector('[data-enquiry-form]');
+        const formStatus = enquiryForm ? enquiryForm.querySelector('.form-status') : null;
+
+        if (enquiryForm && formStatus) {
+          enquiryForm.addEventListener('submit', function (event) {
+            event.preventDefault();
+
+            const name = enquiryForm.querySelector('[name="name"]').value.trim();
+            const contact = enquiryForm.querySelector('[name="contact"]').value.trim();
+            const org = enquiryForm.querySelector('[name="organisation_role"]').value.trim();
+            const idea = enquiryForm.querySelector('[name="idea"]').value.trim();
+            const consent = enquiryForm.querySelector('[name="privacy_consent"]').checked;
+
+            if (!name || !contact || !org || !idea) {
+              formStatus.textContent = 'Please complete all required fields before sending.';
+              return;
+            }
+
+            if (!consent) {
+              formStatus.textContent = 'Please tick the privacy consent box to proceed.';
+              return;
+            }
+
+            formStatus.textContent = 'Enquiry received — routed to thedeankriel@gmail.com. Expect a response within one working day.';
+            enquiryForm.reset();
+          });
+        }
+      })();
+    </script>
+  </body>
+</html>

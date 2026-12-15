@@ -1,0 +1,17 @@
+{
+  "name": "Dean Kriel — Strategy Lead: Brand & Performance",
+  "short_name": "Dean Kriel",
+  "description": "Cape Town-based Strategy Lead specialising in brand, performance and AI-native creative effectiveness.",
+  "start_url": "/",
+  "lang": "en-ZA",
+  "display": "browser",
+  "background_color": "#082F31",
+  "theme_color": "#0F4C4E",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
